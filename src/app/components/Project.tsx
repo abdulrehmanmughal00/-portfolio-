@@ -19,7 +19,7 @@ const projects = [
     title: "Modenify – E-commerce Store",
     image: "/modenify.png",
     desc: "A modern Shopify e-commerce store featuring a clean design, product collections, responsive layouts, and a seamless shopping experience.",
-    tech: ["Shopify", "Liquid", "JavaScript", "CSS"],
+    tech: ["Shopify", "Liquid",  "CSS"],
     link: "https://modenify.com/",
   },
   {
