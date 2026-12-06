@@ -17,7 +17,7 @@ const Contact = () => {
   const [message, setMessage] = useState("");
   const contactInfo: ContactInfo = {
     email: "abdulrehmanmuglll00@gmail.com",
-    phone: " 03131129224",
+    phone: "03131129224",
     location: "Pakistan , Karachi",
   };
 
@@ -86,7 +86,7 @@ const Contact = () => {
 
           <p className={Styles.desc}>
             I&apos;m always interested in new opportunities and exciting
-            frontend projects. Let&apos;s create something amazing together!
+            full stack projects. Let&apos;s create something amazing together!
           </p>
 
           <div className={Styles.infoWrapper}>

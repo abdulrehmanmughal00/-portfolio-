@@ -22,6 +22,21 @@ const projects = [
     tech: ["Shopify", "Liquid", "JavaScript", "CSS"],
     link: "https://modenify.com/",
   },
+  {
+    id: 3,
+    title: "Bankly – Banking Application",
+    image: "/bank-ly.png",
+    desc: "A full-stack banking application featuring secure authentication, account management, balance tracking, transaction history, and fund transfers with MongoDB transactions and ledger-based accounting.",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+    
+    ],
+    link: "https://bank-ly.vercel.app/",
+  },
 ];
 
 const Project = () => {

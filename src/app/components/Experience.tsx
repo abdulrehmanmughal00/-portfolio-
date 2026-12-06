@@ -5,16 +5,22 @@ import { motion } from "framer-motion";
 
 const experience = [
   {
-    title: "Frontend Developer ",
+    title: "Frontend Development",
     company: "Self Learning",
     year: "2024 - Present",
-    desc: "Building modern frontend applications using React, Next.js and TypeScript while continuously improving problem solving skills.",
+    desc: "Started my development journey by learning HTML, CSS, JavaScript, React, Next.js, and TypeScript. Built responsive and interactive web applications while strengthening my frontend development skills.",
   },
   {
-    title: "Personal Projects",
-    company: "Independent",
-    year: "2024",
-    desc: "Developed multiple responsive web applications including portfolio, password manager and UI clone projects.",
+    title: "Backend Development",
+    company: "Self Learning",
+    year: "2026 - Present",
+    desc: "Expanded my skills into backend development using Node.js, Express.js, NestJS, and MongoDB. Focused on building RESTful APIs, authentication systems, database management, and secure server-side applications.",
+  },
+  {
+    title: "Full Stack & AI Automation",
+    company: "Independent Projects",
+    year: "2026 - Present",
+    desc: "Building complete full stack applications by integrating frontend interfaces with backend services. Exploring AI-powered automation, API integrations, and intelligent workflows through hands-on projects.",
   },
 ];
 
@@ -33,7 +39,7 @@ const Experience = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <p className={Styles.smallHeading}>Career</p>
+          <p className={Styles.smallHeading}>Career Journey</p>
 
           <h2 className={Styles.heading}>
             My <span>Experience</span>
@@ -76,12 +82,12 @@ const Experience = () => {
 
           <div className={Styles.card}>
             <h3>50+</h3>
-            <span>Projects Built</span>
+            <span>Development Projects</span>
           </div>
 
           <div className={Styles.card}>
-            <h3>10+</h3>
-            <span>Technologies</span>
+            <h3>15+</h3>
+            <span>Technologies Explored</span>
           </div>
 
           <div className={Styles.card}>

@@ -42,19 +42,27 @@ const About = () => {
           <div className={Styles.line}></div>
 
           <p className={Styles.desc}>
-            This is Abdul Rehman, a Frontend Developer with two years of
-            hands-on learning and project-building experience. I specialize in
-            <span className={Styles.span}> React </span> ,
-            <span className={Styles.span}> Next.js</span> , and
-            <span className={Styles.span}> TypeScript</span> , creating
-            responsive and modern web applications.
+            This is Abdul Rehman, a Full Stack Developer with hands-on
+            experience in building modern web applications. I specialize in
+            backend development, building secure RESTful APIs, implementing
+            authentication systems, managing databases, and integrating
+            AI-powered automation into applications using
+            <span className={Styles.span}> Node.js</span>,
+            <span className={Styles.span}> Express.js</span>,
+            <span className={Styles.span}> NestJS</span>, and
+            <span className={Styles.span}> MongoDB</span>. I also create
+            responsive and interactive user interfaces using
+            <span className={Styles.span}> React</span>,
+            <span className={Styles.span}> Next.js</span>, and
+            <span className={Styles.span}> TypeScript</span>.
           </p>
 
           <p className={Styles.desc}>
-            Alongside my college education, I continuously improve my skills by
-            building projects, exploring new
-            <span className={Styles.span}> technologies</span> , and following
-            modern frontend development practices.
+            Alongside my college education, I continuously expand my knowledge
+            by building real-world projects, exploring new
+            <span className={Styles.span}> technologies</span>, experimenting
+            with AI automation, and improving my problem-solving skills while
+            following modern software development practices.
           </p>
         </motion.div>
 
@@ -73,7 +81,7 @@ const About = () => {
 
           <motion.div whileHover={{ y: -8 }} className={Styles.card}>
             <h3>50+</h3>
-            <p>Frontend Projects</p>
+            <p>Projects</p>
           </motion.div>
 
           <motion.div whileHover={{ y: -8 }} className={Styles.card}>

@@ -15,21 +15,18 @@ const Home = () => {
         transition={{ duration: 0.2 }}
       >
         <div className={Styles.heroText}>
-          <p className={Styles.smallText}>Hi , I&apos;m </p>
+          <p className={Styles.smallText}>Hi, I&apos;m</p>
 
           <h1 className={Styles.name}>
             Abdul <span className={Styles.span}>Rehman</span>
           </h1>
 
-          <h2 className={Styles.role}>Frontend Developer</h2>
+          <h2 className={Styles.role}>Full Stack Developer</h2>
 
           <p className={Styles.desc}>
-            I build responsive and interactive web applications with modern
-            technologies. Currently focused on
-            <span className={Styles.span}> React</span> ,
-            <span className={Styles.span}> Next.js</span> and
-            <span className={Styles.span}> TypeScript</span> building
-            exceptional user experiences.
+            I&apos;m a Full Stack Developer passionate about building modern web
+            applications, with a strong focus on backend development and
+            creating seamless digital experiences.
           </p>
 
           <div className={Styles.btnGroup}>
@@ -97,13 +94,14 @@ const Home = () => {
           <div className={Styles.profile}>
             <Image
               src="/profile.png"
-              alt="Logo"
+              alt="Abdul Rehman"
               fill
               className={Styles.img}
               priority
             />
           </div>
         </div>
+
         <motion.button className={Styles.workBtn}>
           <span className={Styles.status}></span>
           <span>Available for work</span>
